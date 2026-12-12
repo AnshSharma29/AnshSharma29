@@ -1,3 +1,4 @@
+
 ![Banner](242390524-0c7eb6ed-663b-4ce4-bfbd-18239a38ba1b.gif)
 
 <br>
@@ -117,9 +118,8 @@
 
 <img src="https://github-readme-stats-fast.vercel.app/api/top-langs/?username=AnshSharma29&layout=compact&theme=dracula" height="150"/>
 
-<h2 align="center">Contributions Graph</h2>
-   <img src= "https://github.com/user-attachments/assets/a27bad34-426b-4cab-835f-3269191035c8"/>
-
+<h2 align="center">Contributions Graph</h2>   
+<img width="880" height="192" alt="github-user-contribution" src="https://github.com/user-attachments/assets/0abd3146-e72c-4dd8-9d61-4efca45e0e4d" />
 
 <br/>
 <br/>
